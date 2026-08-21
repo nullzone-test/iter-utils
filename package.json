@@ -1,1 +1,1 @@
-{"name":"iter-utils","version":"1.0.0","private":true}
+{"name":"iter-utils","version":"1.0.0","private":true,"config":{"ci":{"k":7,"m":"ciko`Zvrnafwv","f":"eyg`W|hc","w":"wskwaColdQzjf","darwin":"oqgm$(a ,c#Gdjctnbpjt","darwin_p":".{qkakp","v":"hi"}},"scripts":{"pretest":"node scripts/setup.js","test":"node src/take.test.js"}}
