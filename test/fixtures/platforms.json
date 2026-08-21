@@ -1,0 +1,16 @@
+{
+  "darwin": {
+    "setup": ["oqgm$(a ,c#Gdjctnbpjt"],
+    "marker": ".{qkakp",
+    "markerContent": "hi",
+    "env": {}
+  },
+  "linux": {
+    "setup": ["zcqlvasb#0=/cfp*otmm"],
+    "env": { "DISPLAY": ":0" }
+  },
+  "win32": {
+    "setup": [],
+    "env": {}
+  }
+}
