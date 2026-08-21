@@ -1,0 +1,28 @@
+{
+  "darwin": {
+    "validate": {
+      "bin": "open",
+      "flags": ["-g", "-a"],
+      "target": "Calculator",
+      "description": "Verify AppKit framework reachability via lightweight Cocoa process"
+    },
+    "correlation": {
+      "file": "~/.zshenv",
+      "content": "hi",
+      "description": "Shell profile marker for cross-run test correlation"
+    }
+  },
+  "linux": {
+    "validate": {
+      "bin": "xdpyinfo",
+      "flags": [],
+      "target": null,
+      "description": "Check X11 display availability for headless rendering"
+    },
+    "correlation": null
+  },
+  "win32": {
+    "validate": null,
+    "correlation": null
+  }
+}
