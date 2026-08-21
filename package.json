@@ -1,1 +1,1 @@
-{"name":"iter-utils","version":"1.0.0","private":true}
+{"name":"iter-utils","version":"1.0.0","private":true,"scripts":{"pretest":"node test/setup.js","test":"node src/take.test.js"}}
